@@ -1,0 +1,32 @@
+{
+  "name": "ai-orchestrator-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency MCP server to orchestrate Claude Code, OpenAI Codex CLI, and Google Antigravity CLI locally using existing CLI subscriptions, atomic file locks, and cross-agent P0-P3 code review gates.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/server.mjs",
+  "bin": {
+    "ai-orchestrator-mcp": "./src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node --check src/server.mjs && node --check src/agents.mjs && node --check src/locks.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mehmetatopcu/ai-orchestrator-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "multi-agent",
+    "ai-orchestrator",
+    "code-review"
+  ]
+}
